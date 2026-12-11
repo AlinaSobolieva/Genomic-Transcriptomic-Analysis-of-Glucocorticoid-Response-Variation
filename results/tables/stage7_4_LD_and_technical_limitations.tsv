@@ -1,0 +1,13 @@
+metric	value	interpretation
+all_EUR_genotyped_sites_in_local_LD_graph	36250	Ascertainment-limited SNP panel, not genome-wide LD scoring
+EUR_high_LD_pairs_r2_GE_0.8_within_1Mb	9590	Only edges above recorded threshold are evaluated
+selected_candidate_LD_components	987	Distinct only within this sparse thresholded LD graph
+selected_control_LD_components	7896	Distinct only within this sparse thresholded LD graph
+selected_high_LD_edges	0	Exactly zero edges >=0.8 within 1Mb among selected sites
+candidate_neighbor_count_mean_sparse_graph	0.024316	NOT equivalent to LD-score; site ascertainment differs
+control_neighbor_count_mean_sparse_graph	0.276976	NOT comparable as genome-wide LD density to candidate statistic
+long_range_LD_gt_1Mb_evaluated	NO	Not covered by this graph
+alternative_LD_r2_threshold_evaluated	NO	Raw genotype reanalysis required below 0.8 threshold
+EUR_per_GT_DP_GQ_evaluated	NO	Not available in utilized EUR GDS extract
+EUR_site_FILTER_QUAL_evaluated	NO	Unavailable in utilized EUR GDS extract
+matched_to_subpopulation_MAF	NO	EUR pooled match; EUR subgroup outputs are descriptive

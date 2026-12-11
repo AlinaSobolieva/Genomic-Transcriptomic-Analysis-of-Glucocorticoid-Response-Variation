@@ -1,0 +1,38 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Rproj.user/
+# Sensitive, restricted, private or bulky raw sequencing/genotyping inputs
+*.vcf
+*.vcf.gz
+*.bcf
+*.gds
+*.bam
+*.bai
+*.cram
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.rds
+# Untracked local working folders and download caches
+local_data/
+scratch/
+cache/
+logs/
+*.log
+# Generated result audit and temporary caches
+results/audit_generated/
+# Do not commit access tokens
+.env
+.env.*
+credentials.json
+
+# Large outputs generated during optional R recount3 rerun
+PART_B_RNASEQ/
+data/raw/

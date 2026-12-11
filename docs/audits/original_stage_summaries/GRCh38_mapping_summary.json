@@ -1,0 +1,18 @@
+{
+  "source": "Ensembl REST POST /variation/human (GRCh38 canonical chromosome mappings)",
+  "retrieved_utc": "2026-11-03T21:09:03.363588+00:00",
+  "unique_candidate_rsIDs": 1120,
+  "GDU_prior_ID_matches": 1079,
+  "GDU_unmatched_ID_prior": 41,
+  "position_status_counts": {
+    "CHR_POS_MATCH": 1073,
+    "NOT_MATCHED_BY_GDU_VCF_ID_NEEDS_POSITION_SCAN": 39,
+    "NO_GRCH38_CANONICAL_MAPPING": 8
+  },
+  "allele_status_counts": {
+    "VCF_ALLELES_SUBSET_OF_ENSEMBL": 1072,
+    "NOT_CHECKED": 47,
+    "COMPLEX_ALLELES_REVIEW": 1
+  },
+  "important": "This compares Ensembl mappings with GDU VCF positions; it does not prove genotype quality, causal variants, or frequency differences. Missing rsID requires positional check in full GDU VCF."
+}

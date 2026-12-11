@@ -1,0 +1,21 @@
+name: gc-response-popgen
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy>=1.23.0
+  - pandas>=1.5.0
+  - scipy>=1.9.0
+  - scikit-learn>=1.1.0
+  - matplotlib>=3.6.0
+  - seaborn>=0.12.0
+  - openpyxl>=3.0.0
+  - r-base=4.3.1
+  - bioconductor-deseq2>=1.40.0
+  - bioconductor-clusterprofiler>=4.8.0
+  - bioconductor-reactomepa>=1.44.0
+  - bioconductor-org.hs.eg.db>=3.17.0
+  - r-pheatmap>=1.0.12
+  - r-ggplot2>=3.4.0

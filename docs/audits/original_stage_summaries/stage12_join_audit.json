@@ -1,0 +1,46 @@
+{
+  "stage": "12.1_SNP_source_target_gene_to_A549_exploratory_join",
+  "status": "PASS_INTERNAL_INTEGRATION_NOT_CAUSAL_QTL_VALIDATION",
+  "n_frozen_candidate_SNP": 987,
+  "n_final_matched_control_sites": 7896,
+  "n_published_source_records_for_987_SNP_before_dedup": 1280,
+  "n_exact_duplicate_source_records_collapsed": 3,
+  "n_unique_source_evidence_rows": 1277,
+  "n_source_SNPs": 987,
+  "n_tested_A549_genes": 16150,
+  "n_A549_gene_time_contrasts": 96900,
+  "n_A549_temporal_cluster_genes": 2523,
+  "n_source_evidence_rows_by_link_status": {
+    "AMBIGUOUS_SYMBOL_MULTIPLE_GENE_IDS": 3,
+    "ENTREZ_ID_NOT_MAPPED_TO_TESTED_GENE": 1,
+    "EXACT_GENE_SYMBOL_UNIQUE": 1021,
+    "GENE_SYMBOL_NOT_TESTED_OR_SYMBOL_CHANGED": 249,
+    "NO_PUBLISHED_TARGET_GENE": 3
+  },
+  "n_SNPs_with_at_least_one_unique_A549_gene_link": 796,
+  "n_unique_matched_A549_genes": 742,
+  "n_SNPs_with_priority_A549_gene": 60,
+  "n_unique_priority_A549_genes_with_published_SNP_link": 48,
+  "n_SNPs_with_LRT_FDR_gene": 119,
+  "n_unique_LRT_FDR_genes_with_published_SNP_link": 103,
+  "n_of_11_shortlist_with_published_gene_link": 0,
+  "reference_assemblies": "SNP positions are GRCh38; RNA gene IDs are GENCODE v19/GRCh37; joined by curated source gene symbol / selected Entrez mapping, never position liftover",
+  "inference_limitations": [
+    "Published SNP-to-target association is not proof of causal effect.",
+    "Source QTL cell type/stimulus differs from A549 bulk time-series context; transfer is not demonstrated.",
+    "Expression change without within-dataset genotypes cannot establish a response-eQTL.",
+    "Source gene symbols may change across annotation versions; non-unique or absent names remain unmatched.",
+    "Two replicates per group and transcript idxstats-derived gene alignment counts make DESeq2 p-values exploratory.",
+    "Source variant-gene link and RNA response are not independent validation of drug-response causality.",
+    "Matched-control population probability is not a calibrated p-value."
+  ],
+  "input_sha256": {
+    "frequencies": "8bd4f3a6dcc8a43734b37e8c1384b430cae623f07185458ce8a57aeb66f4916e",
+    "background": "ac9535e68388ec09f919341ca091ed6e422eb984d130c1739e3112c2b6d6975a",
+    "literature": "ed5c9531dbcfcbe95662d7b9625b98f4610f3f8b82aa4eb9ecc3e74bac18bf42",
+    "lrt": "2e352b564d11e7d3927c89b818c8936c0d200158dfc70e2168f15dad1b1a3bf5",
+    "time": "cffd264436ef787a585413eae371aa0e499fb53fb27e5196010990ae6793f415",
+    "clusters": "d137f16cf2c40caabdbb2ce2622747e07be37df60d690955ec68054c636d5218",
+    "entrez_partial": "c14ac38709f6829da5a28df04bbfd2b3b8f58922d4f3ab66ef667e6330602fa3"
+  }
+}

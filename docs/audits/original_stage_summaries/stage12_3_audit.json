@@ -1,0 +1,28 @@
+{
+  "stage": "12.3",
+  "status": "EXPLORATORY_ASSOCIATION_BENCHMARK_ONLY",
+  "n_gene_universe": 16150,
+  "n_literature_linked_genes": 742,
+  "n_priority_genes": 1358,
+  "n_interaction_genes": 1943,
+  "n_expression_deciles": 10,
+  "expression_proxy": "DESeq2 baseMean (from Stage 10 LRT)",
+  "predefined_primary_outcomes": [
+    "Priority at >=1 timepoint",
+    "Treatment-by-time LRT"
+  ],
+  "permutation_draws": 20000,
+  "seed": 20261106,
+  "input_sha256": {
+    "lrt": "2e352b564d11e7d3927c89b818c8936c0d200158dfc70e2168f15dad1b1a3bf5",
+    "time": "cffd264436ef787a585413eae371aa0e499fb53fb27e5196010990ae6793f415",
+    "linked": "991350b258bff8a3d5923bf2052b9a6961242a27e073e105bfd07e1a8277bcd9"
+  },
+  "limits": [
+    "Published QTL target genes were not selected at random from tested genes.",
+    "Expression strata do not adjust for gene length, exon architecture, annotation or cell-type context.",
+    "The pooled literature target set is not a direct A549 genotype-by-treatment test.",
+    "Original transcript-alignment idxstats are not validated fragment-level gene counts.",
+    "Gene-set counts are the unit of analysis, not publication/SNP row counts."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "generated_utc": "2026-11-04T12:19:32.125737+00:00",
+  "all_literature_candidates": 1120,
+  "stage2_exact_biallelic_snv": 1051,
+  "QC_status_counts": {
+    "PASS_GENOTYPE_QC": 1011,
+    "FAIL": 40,
+    "NOT_EVALUATED_STAGE2_AMBIGUOUS": 69
+  },
+  "QC_failure_reasons_overlap": {
+    "GDU_SITE_FILTER_NOT_PASS": 6,
+    "GDU_CALL_RATE_LT_0.95_AFTER_DP_GQ": 40
+  },
+  "candidate_QC_pass": 1011,
+  "EUR_LD_high_r2_pairs": 31,
+  "candidate_LD_clusters_including_singletons": 987,
+  "candidate_LD_representative_count": 987,
+  "source_sha256": {
+    "harmonized": "2fc88aa025e523dca4eeec12c92e074274683183d049e728ad4e18ef8f95cc16",
+    "gdu_rsid": "a14ae00a02c3a3cfe934464f1459ece0995c04bfe32a77e268bb33a986736aab",
+    "gdu_rescue": "04ba3899ec11a321666e8a5e89feb2ae683c0e0bf7f80bd10222c92bcceeb8be",
+    "eur": "e1e98ac009ed7ec03b729771a8baa42819f971c93abfdb5d75171e5fc8ddddf2",
+    "eur_confirmed": "7568ca2efc0b55934433d1f4c3525acb56d516a0e54ee20b8d12a2eb5de04844"
+  },
+  "NOT_PERFORMED": [
+    "matched_background_candidate_equivalence",
+    "EUR_per_genotype_DP_GQ",
+    "genomic_mappability_coverage_assessment",
+    "final_matched_background_statistic",
+    "population_AF_effect_test"
+  ]
+}

@@ -1,0 +1,6 @@
+set	input_genes	mapped_ENTREZ	GO_BP_FDR05	Reactome_FDR05
+LRT_FDR05	3157	2795	762	83
+Time_priority	2341	1852	612	43
+Cluster_Lower	2019	1699	480	128
+Cluster_ModerateHigher	1993	1638	233	10
+Cluster_StrongHigher	299	251	38	2

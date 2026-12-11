@@ -1,0 +1,33 @@
+{
+  "stage": "6.1_EXPLORATORY_MATCHED_REFERENCE_TEST_NOT_CAUSAL_OR_FULLY_CALIBRATED",
+  "endpoint": "mean absolute (GDU ALT AF - EUR ALT AF)",
+  "n_LD_representative_candidates": 987,
+  "controls_per_candidate": 8,
+  "candidate_mean_abs_delta_AF": 0.033165288044579536,
+  "control_mean_abs_delta_AF": 0.03417577744807498,
+  "candidate_minus_control_mean_abs_delta_AF": -0.0010104894034954418,
+  "candidate_mean_abs_delta_AF_percentage_points": 3.3165288044579535,
+  "control_mean_abs_delta_AF_percentage_points": 3.4175777448074975,
+  "difference_percentage_points": -0.10104894034954418,
+  "n_random_one_control_per_candidate_reference_draws": 20000,
+  "reference_draw_mean": 0.034174713045220115,
+  "reference_draw_2_5percent": 0.032634697706079026,
+  "reference_draw_97_5percent": 0.03572462043290273,
+  "empirical_upper_tail_probability_candidate_at_least_as_divergent": 0.9022548872556372,
+  "empirical_lower_tail_probability": 0.09779511024448778,
+  "bootstrap_candidate_cluster_replicates": 10000,
+  "bootstrap_95percent_CI_candidate_minus_mean_8_controls": {
+    "low": -0.002737235470450229,
+    "high": 0.0007172453012696298
+  },
+  "random_seed": 20261105,
+  "IMPORTANT_INTERPRETATION": [
+    "One-sided hypothesis is enrichment of mean |delta AF| at literature SNPs vs matched reference.",
+    "The reported Monte Carlo upper tail is a CONDITIONAL MATCHED-REFERENCE SCORE, not an exact random-label permutation test.",
+    "The bootstrap interval describes uncertainty over the panel of SNP loci conditional on selected control choices, not full technical uncertainty.",
+    "No genome-wide LD score matching, chromosome-perfect matching, or cross-platform DP/GQ equivalence has been established.",
+    "GDU ascertainment and population history differences may confound the reference comparison.",
+    "Null or contrary results do NOT imply glucocorticoid response has no genetic influences."
+  ],
+  "matched_background_SHA256": "ac9535e68388ec09f919341ca091ed6e422eb984d130c1739e3112c2b6d6975a"
+}

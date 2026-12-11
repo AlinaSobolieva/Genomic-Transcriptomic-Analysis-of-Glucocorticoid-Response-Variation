@@ -1,0 +1,27 @@
+{
+  "status": "PASS_NEW_SUPPLEMENT_INDEPENDENT_VERIFICATION",
+  "independently_new_verified_pairs": 7,
+  "pairs_verified_in_prior_stage": 2,
+  "total_verified_unique_SNP_gene_pairs": 9,
+  "total_source_evidence_rows": 11,
+  "new_individual_evidence_rows": 9,
+  "original_workbooks": {
+    "Nguyen_gkac1045_zip_sha256": "2bfba0229b27caca71bbced623f389cf8118f20c9b000bb781f0f820a647346d",
+    "Nguyen_Supplementary_Data_2_nested_file_sha256": "ab0d6f49f81e822462d8deb8694e213bd2500ca38d05cb4be1efa99249e8ce0e",
+    "Moore_s41398_zipless_xlsx_sha256": "e20662c9964e78edf06584d6a287f2ede5a8be3b9dd4375a089be9d105c3d2f1"
+  },
+  "previous_audit_sha256": "345a8006a9b3a07dc0acc8d73f9fc3c58a38164fad1de077695f6bcef5e9759d",
+  "evidence_status_counts": {
+    "PREVIOUSLY_VERIFIED_ARLOTH_OR_MARANVILLE": 2,
+    "NEW_ORIGINAL_SUPPLEMENT_ROW_VERIFIED": 9
+  },
+  "exceptions": [
+    "Nguyen ZNF367: STARR-seq Yes (locus-level) but both A549 allelic comparisons Non-Sig.",
+    "Moore GR-eQTL FDR is not an allele-effect sign or magnitude. Moore log2FC columns are transcript response, not genetic effect.",
+    "Moore ENC1 rs113406520: explicit SNPxsex test row 771, p=0.30150598, adjusted p=0.99836038 (not significant).",
+    "LCL cortisol/A549 STARR experiments differ from GSE104714 dexamethasone RNA-seq.",
+    "GRCh38 variant coordinates in part A were not compared with original positions via liftover here.",
+    "Previous SGK1 and SLC7A7 evidence remains dependent on earlier source review, not the two new uploads.",
+    "Exploratory A549 DESeq2 FDR remain unvalidated due to idxstats-derived gene counts."
+  ]
+}

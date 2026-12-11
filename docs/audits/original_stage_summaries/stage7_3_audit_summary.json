@@ -1,0 +1,38 @@
+{
+  "stage": "7.3 literature evidence classes and matched-background sensitivity",
+  "status": "PASS_EXPLORATORY_SOURCE_COVERAGE_AND_NUMERIC_CHECKS",
+  "n_candidate_rsID": 987,
+  "n_controls": 7896,
+  "candidate_rsID_with_any_source": 987,
+  "candidate_rsID_missing_source": 0,
+  "study_membership_counts_overlap": {
+    "Arloth 2015": 251,
+    "Moore 2021": 675,
+    "Nguyen 2022 (PGx-eQTL)": 64,
+    "Maranville 2011": 12
+  },
+  "candidate_rsID_with_multiple_studies": 15,
+  "source_evidence_rows_for_selected_SNPs": 1280,
+  "Maranville_GC_only_hierarchical_candidates": 11,
+  "Maranville_Bayesian_scan_candidates": 1,
+  "Nguyen_evidence_tier_A": 48,
+  "Nguyen_evidence_tier_B": 16,
+  "global_candidate_minus_control": -0.001010489401621074,
+  "random_seed_base": 20261105,
+  "bootstrap_replicates_per_group_n_ge_10": 10000,
+  "input_SHA256": {
+    "matched_background.tsv": "ac9535e68388ec09f919341ca091ed6e422eb984d130c1739e3112c2b6d6975a",
+    "stage6_1_candidate_matched_contrasts.tsv": "a3b0c31a51b93fa65d5a7ae8a0684f2aa9d7ef7f5fd49962de26edd53e93c990",
+    "stage7_3_literature_source_index.tsv": "ed5c9531dbcfcbe95662d7b9625b98f4610f3f8b82aa4eb9ecc3e74bac18bf42"
+  },
+  "methodology_warnings": [
+    "Study-level and Moore stratum subgroup sets overlap; sum of their counts is not 987.",
+    "Moore female/male subset association is NOT a formal test of genotype-by-sex interaction.",
+    "The Nguyen cortisol source in this inventory is pharmacogenomic expression eQTL (PGx-eQTL), NOT PGx-3-prime aQTL.",
+    "Maranville hierarchical leads and SNP-level Bayesian interaction hits are different evidence strata.",
+    "Candidate vs control matching is inherited from pooled EUR and is not re-optimized by study/tier.",
+    "Bootstrap samples candidate matched sets, not genotype donors, and cannot resolve platform bias.",
+    "No calibrated permutation p-values; any exploratory subgroup CI is conditional on original matched panel.",
+    "Small groups have poor precision. This report is not an independent replication of the literature association."
+  ]
+}

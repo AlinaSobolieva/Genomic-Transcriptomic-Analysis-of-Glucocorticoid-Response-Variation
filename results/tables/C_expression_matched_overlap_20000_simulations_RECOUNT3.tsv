@@ -1,0 +1,3 @@
+outcome	observed_linked_hits	expected_under_baseMean_decile_matching	observed_minus_expected	MC_upper_tail_excess_p	MC_lower_tail_depletion_p	MC_two_sided_twice_min_tail	reference_2_5_percentile	reference_median	reference_97_5_percentile	draws	seed	limits
+Priority_any_time	63	61.86347207	1.136527929	0.4567771611	0.598620069	0.9135543223	48	62	77	20000	20261106	Conditional on expression decile only; selection bias, gene length, eQTL ascertainment and cell-type effects remain
+Time_by_treatment_LRT	138	151.3443672	-13.34436719	0.9051547423	0.1118944053	0.2237888106	131	151	172	20000	20261106	Conditional on expression decile only; selection bias, gene length, eQTL ascertainment and cell-type effects remain

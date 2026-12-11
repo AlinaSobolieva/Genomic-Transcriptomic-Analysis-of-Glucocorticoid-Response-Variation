@@ -1,0 +1,7 @@
+hour	old_new_stable_Ensembl_matched	old_priority_on_common	new_priority_on_common	both_priority	spearman_log2FC	opposite_sign_when_both_FDR05
+1	15333	68	82	63	0.8086139179	0
+3	15333	419	531	390	0.885124883	0
+5	15333	839	1042	772	0.9119056817	0
+7	15333	744	932	690	0.9054039313	0
+9	15333	712	914	663	0.907478621	1
+11	15333	617	800	587	0.8965638032	0

@@ -1,0 +1,30 @@
+{
+  "stage": "5.10_FROZEN_OPERATIONAL_MATCHED_BACKGROUND_WITH_DECLARED_LIMITATIONS",
+  "audit_status": "PASS_INTERNAL_AUDIT",
+  "eligible_candidates": 987,
+  "matched_pairs": 7896,
+  "controls_per_candidate": 8,
+  "unique_control_sites": 7896,
+  "unique_control_LD_components": 7896,
+  "direct_high_LD_conflicts_in_selected_panel": 0,
+  "EUR_MAF_absolute_caliper": 0.005,
+  "maximum_chromosome_percentage_point_gap": 4.723911,
+  "same_chromosome_pair_count": 474,
+  "allowed_for": "EXPLORATORY_MATCHED_REFERENCE_COMPARISON_WITH_SENSITIVITY_ANALYSES",
+  "not_established": [
+    "whole-genome LD-density equivalence",
+    "perfect chromosome matching",
+    "EUR per-genotype DP/GQ or site FILTER/QUAL",
+    "cross-platform callability equivalence",
+    "full population representativeness after GDU ascertainment"
+  ],
+  "input_SHA256": {
+    "panel": "d7fe6e36a1f5c02944b63243c86463db4121c1474d5e164c5823e2d471851acd",
+    "stage4": "a545a08e50c891b84af92f9e24f05005b6e29d208cc2d6abc9ae1db4afdf9a60",
+    "targets": "71e4199908045b9c89e16fb8a2842aa6a3ca018acddd51e5bef785c826394718",
+    "ldsites": "9a031085e0790b58dee6e48454d1b7f0411a291b84b9539e3c964357732c9048",
+    "ldpairs": "ec839060ffd34a6157fbb582461ed3ab221a5111b14ef8d02e1897acb5fd3bbc",
+    "summary": "4b05cbbca6f9cbebd7eb4c3514204822e0e8585b3393dd16bb8cedf691322dfb"
+  },
+  "matched_background_SHA256": "ac9535e68388ec09f919341ca091ed6e422eb984d130c1739e3112c2b6d6975a"
+}

@@ -1,0 +1,8 @@
+sensitivity	candidate_strata	eligible_control_rows	controls_per_candidate_mean	candidate_minus_matched_controls	difference_percentage_points	cluster_bootstrap_95pct_low	cluster_bootstrap_95pct_high	bootstrap_draws	notes
+PRIMARY_FROZEN_987x8	987	7896	8.0	-0.0010104894	-0.1010489	-0.0027278639	0.0007630671	10000	Exploratory; conditional on frozen EUR-pooled matching. Not calibrated p-value.
+EXCLUDE_CHR19	922	7376	8.0	-0.0011797379	-0.1179738	-0.0029103578	0.0006017418	10000	Exploratory; conditional on frozen EUR-pooled matching. Not calibrated p-value.
+GDU_COMPLETE_97_OF_97_ALL_9_SITES	777	6216	8.0	-0.0013142754	-0.1314275	-0.003229248	0.0006950769	10000	Exploratory; conditional on frozen EUR-pooled matching. Not calibrated p-value.
+EUR_MAF_CALIPER_LE_0.0025_REQUIRE_GE4	985	7820	7.93909	-0.0010704272	-0.1070427	-0.0027894285	0.0006687582	10000	Exploratory; conditional on frozen EUR-pooled matching. Not calibrated p-value.
+EUR_MAF_CALIPER_LE_0.001_REQUIRE_GE4	978	7717	7.89059	-0.0010979488	-0.1097949	-0.0028715308	0.0006612715	10000	Exploratory; conditional on frozen EUR-pooled matching. Not calibrated p-value.
+EUR_MAF_CALIPER_LE_0.0005_REQUIRE_GE4	935	7102	7.59572	-0.001243222	-0.1243222	-0.0030376233	0.0005398148	10000	Exploratory; conditional on frozen EUR-pooled matching. Not calibrated p-value.
+SAME_CHROMOSOME_CONTROLS_ONLY	301	474	1.57475	-0.0011187632	-0.1118763	-0.0051984844	0.0030157262	10000	Exploratory; conditional on frozen EUR-pooled matching. Not calibrated p-value.

@@ -1,0 +1,22 @@
+{
+  "input_file_name": "Ukraine_bgi_all_ann_GWAS_Clinvar.vcf.gz",
+  "input_size_bytes": 12807869903,
+  "whole_gzip_stream_read_successfully": true,
+  "samples_in_GDU_VCF": 97,
+  "GDU_sample_IDs_match_expected": true,
+  "primary_literature_candidates": 1120,
+  "variant_records_scanned": 18103850,
+  "variant_records_with_rsID_in_ID": 12328823,
+  "candidate_variant_records_selected": 1079,
+  "unique_candidate_rsIDs_matched": 1079,
+  "candidate_rsIDs_not_matched_in_ID": 41,
+  "rsIDs_with_multiple_records": {},
+  "selected_records_without_GT": 0,
+  "reference_header": [],
+  "chr1_contig_length_if_given": [
+    248956422
+  ],
+  "GRCh38_alelle_harmonization": "NOT_VERIFIED",
+  "genotype_QC": "NOT_PERFORMED",
+  "IMPORTANT": "Only rsIDs in VCF ID were matched. Missing rsID != absent variant or AF=0. Raw AC/AN unfiltered; do not use for final population estimates."
+}

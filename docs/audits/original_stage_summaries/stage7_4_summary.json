@@ -1,0 +1,97 @@
+{
+  "stage": "7.4_Final_operational_audit_and_additional_robustness",
+  "status": "PASS_INTERNAL_QC_AND_LD_AUDIT_EXPLORATORY_NO_CALIBRATED_P_VALUE",
+  "frozen_candidate_SNPs": 987,
+  "frozen_control_SNPs": 7896,
+  "unique_candidate_LD_components": 987,
+  "unique_control_LD_components": 7896,
+  "selected_high_LD_pairs_r2_ge_0_8_within_1Mb": 0,
+  "chromosome_max_gap_percentage_points": 4.723911,
+  "primary_mean_difference_candidate_minus_background": -0.0010104894,
+  "primary_difference_percentage_points": -0.1010489,
+  "fraction_candidate_GDU_complete_all_9": 0.7872340425531915,
+  "sensitivity_overview": [
+    {
+      "sensitivity": "PRIMARY_FROZEN_987x8",
+      "candidate_strata": 987,
+      "eligible_control_rows": 7896,
+      "difference_percentage_points": -0.1010489,
+      "cluster_bootstrap_95pct_low": -0.0027278639,
+      "cluster_bootstrap_95pct_high": 0.0007630671
+    },
+    {
+      "sensitivity": "EXCLUDE_CHR19",
+      "candidate_strata": 922,
+      "eligible_control_rows": 7376,
+      "difference_percentage_points": -0.1179738,
+      "cluster_bootstrap_95pct_low": -0.0029103578,
+      "cluster_bootstrap_95pct_high": 0.0006017418
+    },
+    {
+      "sensitivity": "GDU_COMPLETE_97_OF_97_ALL_9_SITES",
+      "candidate_strata": 777,
+      "eligible_control_rows": 6216,
+      "difference_percentage_points": -0.1314275,
+      "cluster_bootstrap_95pct_low": -0.003229248,
+      "cluster_bootstrap_95pct_high": 0.0006950769
+    },
+    {
+      "sensitivity": "EUR_MAF_CALIPER_LE_0.0025_REQUIRE_GE4",
+      "candidate_strata": 985,
+      "eligible_control_rows": 7820,
+      "difference_percentage_points": -0.1070427,
+      "cluster_bootstrap_95pct_low": -0.0027894285,
+      "cluster_bootstrap_95pct_high": 0.0006687582
+    },
+    {
+      "sensitivity": "EUR_MAF_CALIPER_LE_0.001_REQUIRE_GE4",
+      "candidate_strata": 978,
+      "eligible_control_rows": 7717,
+      "difference_percentage_points": -0.1097949,
+      "cluster_bootstrap_95pct_low": -0.0028715308,
+      "cluster_bootstrap_95pct_high": 0.0006612715
+    },
+    {
+      "sensitivity": "EUR_MAF_CALIPER_LE_0.0005_REQUIRE_GE4",
+      "candidate_strata": 935,
+      "eligible_control_rows": 7102,
+      "difference_percentage_points": -0.1243222,
+      "cluster_bootstrap_95pct_low": -0.0030376233,
+      "cluster_bootstrap_95pct_high": 0.0005398148
+    },
+    {
+      "sensitivity": "SAME_CHROMOSOME_CONTROLS_ONLY",
+      "candidate_strata": 301,
+      "eligible_control_rows": 474,
+      "difference_percentage_points": -0.1118763,
+      "cluster_bootstrap_95pct_low": -0.0051984844,
+      "cluster_bootstrap_95pct_high": 0.0030157262
+    }
+  ],
+  "literature_SNP_coverage": 987,
+  "EUR_subpopulations_descriptive_only": [
+    "CEU",
+    "FIN",
+    "GBR",
+    "IBS",
+    "TSI"
+  ],
+  "dataset_provenance_SHA256": {
+    "matched": "ac9535e68388ec09f919341ca091ed6e422eb984d130c1739e3112c2b6d6975a",
+    "contrasts": "a3b0c31a51b93fa65d5a7ae8a0684f2aa9d7ef7f5fd49962de26edd53e93c990",
+    "ld_sites": "9a031085e0790b58dee6e48454d1b7f0411a291b84b9539e3c964357732c9048",
+    "ld_pairs": "ec839060ffd34a6157fbb582461ed3ab221a5111b14ef8d02e1897acb5fd3bbc",
+    "literature": "07a486a6fbb0d94785d7e7585e2d16ea1f603c6e74d7c3a20b1b7065db1c69fa",
+    "stage7_2": "b0ba372555f43005e148d98da8011042f244daee0695a946027cd1478995a03c",
+    "stage6_sensitivity": "0b04c184b9389b96ab904ecbfe6ec437c90f54b6a51d9ec55898dabc95e79fbb"
+  },
+  "caveats": [
+    "Candidate/control sites do not have confirmed matched genome-wide LD scores or uniform ascertainment.",
+    "LD edge absence is only for EUR r2>=0.8 within 1 Mb across 36250 assayed SNPs.",
+    "GDU vs EUR platform/sample ascertainment differences not resolved.",
+    "Pooled EUR matching does not transfer to distinct EUR subgroup MAF matching.",
+    "Subgroup bootstrap draws SNP strata, not individual genotyped donors.",
+    "Conditional matched-reference upper-tail share 0.9023 is not a calibrated permutation p-value.",
+    "No evidence for elevated candidate differentiation under these specific matched-reference comparisons; does NOT rule out genotype-treatment effects or natural selection."
+  ]
+}

@@ -1,0 +1,6 @@
+population	n_samples	n_QC_pass_variants	mean_abs_AF_difference_descriptive	median_abs_AF_difference_descriptive
+CEU	99	1011	0.0412957	0.0320212
+FIN	99	1011	0.0495274	0.0420181
+GBR	91	1011	0.0439605	0.0359125
+IBS	107	1011	0.0462769	0.0371905
+TSI	107	1011	0.0457347	0.0355526

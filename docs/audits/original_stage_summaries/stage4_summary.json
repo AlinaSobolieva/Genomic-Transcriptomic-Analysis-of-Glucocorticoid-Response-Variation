@@ -1,0 +1,45 @@
+{
+  "stage": "A4_descriptive_ALT_allele_frequencies",
+  "generated_utc": "2026-11-04T12:40:09.006933+00:00",
+  "inputs_sha256": {
+    "qc_report": "bbeac859f01b0a9406fcdc23f18ec142e28649569085d903d489f974e31aeab5",
+    "qc_rules": "14da47b1a58d7923b401819e81275dee3bb33409ce80f465c23bbc7cbaa5611e",
+    "gdu_rsid": "a14ae00a02c3a3cfe934464f1459ece0995c04bfe32a77e268bb33a986736aab",
+    "gdu_rescue": "04ba3899ec11a321666e8a5e89feb2ae683c0e0bf7f80bd10222c92bcceeb8be",
+    "eur": "e1e98ac009ed7ec03b729771a8baa42819f971c93abfdb5d75171e5fc8ddddf2",
+    "eur_population": "7098e3f220a8c2ce61cbd02a520eab3ffa215420a7744130669c564c5f0ee9ad"
+  },
+  "literature_candidates": 1120,
+  "QC_PASS_frequency_rows": 1011,
+  "not_QC_PASS_frequency_not_computed": 109,
+  "LD_representatives_preliminary": 987,
+  "EUR_population_AF_rows": 5055,
+  "GDU_samples_total": 97,
+  "EUR_samples_total": 503,
+  "EUR_population_sizes": {
+    "GBR": 91,
+    "FIN": 99,
+    "IBS": 107,
+    "CEU": 99,
+    "TSI": 107
+  },
+  "direction_counts_QC_pass": {
+    "GDU_HIGHER_ALT_AF": 512,
+    "EUR_HIGHER_ALT_AF": 499
+  },
+  "pooled_EUR_mean_abs_delta_AF_QC_pass_descriptive": 0.03312489525222552,
+  "pooled_EUR_median_abs_delta_AF_QC_pass_descriptive": 0.0264291,
+  "pooled_EUR_mean_abs_delta_AF_LD_reps_descriptive": 0.03316528885511651,
+  "CI_method": "Wilson score 95%, z=1.95996398454, uses observed ALT alleles / total diploid called alleles; assumes simple binomial sampling of allele copies and does not adjust for genetic relatedness or structure.",
+  "quality_filter": "GDU site PASS and diploid GT with per-genotype DP>=10 GQ>=20; EUR diploid GT only (individual EUR DP/GQ unavailable in GDS). QC report must confirm >=95% call rate in each group.",
+  "AF_definition": "ALT_AC/(2*number_of_called_diploid_individuals), with ALT matching the Stage 2 harmonized biallelic variant",
+  "comparison_sign": "delta_AF_GDU_minus_EUR = AF_GDU - AF_EUR; positive means higher ALT AF in GDU",
+  "not_statistical_test": "Differences and means are DESCRIPTIVE, not p-values or matched-background significance. No multiple testing, matched background, F_ST, or per-SNP hypothesis tests performed.",
+  "remaining_limitations": [
+    "EUR per-genotype DP/GQ not present in this GDS",
+    "EUR site FILTER/QUAL not yet applied as extra criterion",
+    "BGISEQ versus Illumina callability and mapping differences remain possible",
+    "Wilson CI is not kinship-adjusted",
+    "LD representatives are a provisional sensitivity panel"
+  ]
+}

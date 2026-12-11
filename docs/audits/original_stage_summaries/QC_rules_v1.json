@@ -1,0 +1,39 @@
+{
+  "stage": "A3_candidate_genotype_QC_v1",
+  "date_utc": "2026-11-04T12:19:32.125182+00:00",
+  "candidate_count": 1120,
+  "exact_biallelic_input_count": 1051,
+  "GDU": {
+    "n": 97,
+    "site_FILTER": "PASS",
+    "diploid_GT_alleles": [
+      0,
+      1
+    ],
+    "per_genotype_DP_min_inclusive": 10,
+    "per_genotype_GQ_min_inclusive": 20,
+    "call_rate_min_inclusive": 0.95
+  },
+  "EUR": {
+    "n": 503,
+    "diploid_GT_alleles": [
+      0,
+      1
+    ],
+    "call_rate_min_inclusive": 0.95,
+    "per_genotype_DP_GQ": "not available in extracted GDS TSV; DO NOT assert tested"
+  },
+  "LD": {
+    "population": "EUR_503",
+    "measure": "Pearson_r_squared_of_genotype_dosages",
+    "window_bp": 1000000,
+    "threshold_r2_inclusive": 0.8,
+    "minimum_pairwise_called_samples": 478,
+    "polymorphic_only": "r2 undefined if either marker is monomorphic",
+    "selection": "connected components of thresholded pairs; highest GDU/EUR call rate, higher GDU median GQ, lower position",
+    "role": "preliminary LD-thinned candidate panel; validate analogous background treatment before test"
+  },
+  "no_maf_filter": true,
+  "no_HWE_filter": true,
+  "important": "QC applies to candidates only. Matched-background SNP must undergo analogous QC at Stage5; platform-based biases unresolved."
+}

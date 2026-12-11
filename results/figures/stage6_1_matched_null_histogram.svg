@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="390" viewBox="0 0 860 390">
+<rect x="0" y="0" width="860" height="390" fill="white"/>
+<text x="65" y="25" font-size="18" font-family="Arial" font-weight="bold">Matched-background reference (20,000 draws)</text>
+<path d="M 65 44 V 325 H 830" fill="none" stroke="#4b5563" stroke-width="1.5"/>
+<rect x="66.0" y="325.0" width="23.5" height="0.0" fill="#8aa9ce"/>
+<rect x="91.5" y="325.0" width="23.5" height="0.0" fill="#8aa9ce"/>
+<rect x="117.0" y="324.5" width="23.5" height="0.5" fill="#8aa9ce"/>
+<rect x="142.5" y="324.0" width="23.5" height="1.0" fill="#8aa9ce"/>
+<rect x="168.0" y="323.1" width="23.5" height="1.9" fill="#8aa9ce"/>
+<rect x="193.5" y="319.3" width="23.5" height="5.7" fill="#8aa9ce"/>
+<rect x="219.0" y="314.0" width="23.5" height="11.0" fill="#8aa9ce"/>
+<rect x="244.5" y="301.6" width="23.5" height="23.4" fill="#8aa9ce"/>
+<rect x="270.0" y="285.7" width="23.5" height="39.3" fill="#8aa9ce"/>
+<rect x="295.5" y="253.8" width="23.5" height="71.2" fill="#8aa9ce"/>
+<rect x="321.0" y="210.3" width="23.5" height="114.7" fill="#8aa9ce"/>
+<rect x="346.5" y="162.3" width="23.5" height="162.7" fill="#8aa9ce"/>
+<rect x="372.0" y="113.1" width="23.5" height="211.9" fill="#8aa9ce"/>
+<rect x="397.5" y="65.2" width="23.5" height="259.8" fill="#8aa9ce"/>
+<rect x="423.0" y="44.0" width="23.5" height="281.0" fill="#8aa9ce"/>
+<rect x="448.5" y="54.9" width="23.5" height="270.1" fill="#8aa9ce"/>
+<rect x="474.0" y="68.7" width="23.5" height="256.3" fill="#8aa9ce"/>
+<rect x="499.5" y="104.4" width="23.5" height="220.6" fill="#8aa9ce"/>
+<rect x="525.0" y="158.1" width="23.5" height="166.9" fill="#8aa9ce"/>
+<rect x="550.5" y="203.0" width="23.5" height="122.0" fill="#8aa9ce"/>
+<rect x="576.0" y="238.0" width="23.5" height="87.0" fill="#8aa9ce"/>
+<rect x="601.5" y="271.9" width="23.5" height="53.1" fill="#8aa9ce"/>
+<rect x="627.0" y="297.4" width="23.5" height="27.6" fill="#8aa9ce"/>
+<rect x="652.5" y="311.6" width="23.5" height="13.4" fill="#8aa9ce"/>
+<rect x="678.0" y="319.6" width="23.5" height="5.4" fill="#8aa9ce"/>
+<rect x="703.5" y="321.3" width="23.5" height="3.7" fill="#8aa9ce"/>
+<rect x="729.0" y="323.8" width="23.5" height="1.2" fill="#8aa9ce"/>
+<rect x="754.5" y="324.3" width="23.5" height="0.7" fill="#8aa9ce"/>
+<rect x="780.0" y="325.0" width="23.5" height="0.0" fill="#8aa9ce"/>
+<rect x="805.5" y="325.0" width="23.5" height="0.0" fill="#8aa9ce"/>
+<path d="M 339.26 44 V 325" stroke="#a72c4a" stroke-width="3"/>
+<text x="346.3" y="58" font-size="12" font-family="Arial" fill="#a72c4a">Observed candidate mean</text>
+<text x="65.0" y="347" font-size="12" font-family="Arial" text-anchor="middle">3.07</text>
+<text x="256.2" y="347" font-size="12" font-family="Arial" text-anchor="middle">3.24</text>
+<text x="447.5" y="347" font-size="12" font-family="Arial" text-anchor="middle">3.41</text>
+<text x="638.8" y="347" font-size="12" font-family="Arial" text-anchor="middle">3.59</text>
+<text x="830.0" y="347" font-size="12" font-family="Arial" text-anchor="middle">3.76</text>
+<text x="447.5" y="377" font-size="13" font-family="Arial" text-anchor="middle">Mean absolute delta AF (percentage points)</text>
+</svg>
