@@ -1,6 +1,6 @@
 # Genomic and transcriptomic analysis of glucocorticoid response variation
 
-Reproducibility-focused research repository supporting the Master's thesis:
+Research archive supporting the Master's thesis:
 
 > **Genomic and transcriptomic analysis of genetic variants associated with interindividual variation in the transcriptional response to glucocorticoids in a population and evolutionary context**
 
@@ -125,4 +125,4 @@ Additional plots: [temporal log2FC heatmap](results/figures/B_recount3_temporal_
 
 ## Citation and rights
 
-See [CITATION.cff](CITATION.cff) and the official thesis. **No software/data license has yet been selected**; contributors and rights holders should approve licensing before public release. Third-party sources retain their original rights. Do not distribute restricted individual-level genotype data.
+See [CITATION.cff](CITATION.cff) and the official thesis. Original analysis scripts and validation code in this repository are released under the [MIT License](LICENSE). Third-party datasets, derived literature indices, and public sources (including 1000 Genomes Project, GSE104714 / recount3, and published supplemental tables) retain their original licenses and access terms. Restricted individual-level genotype data are not distributed.
